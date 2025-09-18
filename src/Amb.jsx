@@ -1,4 +1,5 @@
-import React from 'react';
+
+import React,{ useState, useEffect } from 'react';
 
 const styles = {
   root: {
@@ -14,7 +15,7 @@ const styles = {
     padding: '1rem 2rem',
     position: 'sticky',
     top: 0,
-    zIndex: 1000,
+    zIndex: 1000,q
   },
   nav: {
     display: 'flex',

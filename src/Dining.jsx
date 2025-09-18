@@ -99,7 +99,6 @@ const Dining = () => {
           <div style={styles.navLinks}>
             <a style={styles.navLink} href="/">Home</a>
             <a style={styles.navLink} href="/rooms">Rooms</a>
-            <a style={styles.navLink} href="/amb">Amenities</a>
             <a style={styles.navLink} href="/booking">Book Now</a>
           </div>
         </nav>

@@ -168,7 +168,7 @@ const Booking = () => {
             <a style={styles.navLink} href="/">Home</a>
             <a style={styles.navLink} href="/rooms">Rooms</a>
             <a style={styles.navLink} href="/dining">Dining</a>
-            <a style={styles.navLink} href="/amenities">Amenities</a>
+            
           </div>
         </nav>
       </header>

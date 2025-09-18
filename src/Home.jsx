@@ -71,7 +71,7 @@ export default function Home() {
         <nav>
           <a href="Rooms" style={styles.navLink}>Rooms</a>
           <a href="dining" style={styles.navLink}>Dining</a>
-          <a href="amb" style={styles.navLink}>Amenities</a>
+          
           <a href="booking" style={styles.navLink}>Book Now</a>
         </nav>
       </header>
